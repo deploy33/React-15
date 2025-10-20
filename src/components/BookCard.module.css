@@ -1,0 +1,40 @@
+.card {
+  border: 1px solid rgba(128, 128, 128, 0.3);
+  background-color: var(--bg);
+  color: var(--text);
+  padding: 1rem;
+  width: 200px;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: background-color var(--transition), color var(--transition);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.card h3 {
+  margin: 0.5rem 0;
+  font-size: 1.1rem;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 0.9rem;
+  min-height: 2.5rem;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-weight: 500;
+  color: var(--primary);
+  transition: color var(--transition);
+}
+
+.card a:hover {
+  color: var(--primary-hover);
+}
